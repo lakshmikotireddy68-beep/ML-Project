@@ -1,0 +1,31 @@
+CGPA,Communication_Skills,Aptitude_Score,Technical_Skills,Internship_Experience,Projects_Completed,Placement_Status
+High,Good,High,Strong,Yes,Good,Placed
+High,Good,High,Strong,No,Good,Placed
+Medium,Good,Medium,Moderate,Yes,Average,Placed
+Low,Poor,Low,Weak,No,Poor,Not Placed
+High,Average,High,Strong,Yes,Good,Placed
+Medium,Average,Medium,Moderate,No,Average,Not Placed
+Low,Poor,Low,Weak,No,Poor,Not Placed
+High,Good,Medium,Strong,Yes,Good,Placed
+Medium,Good,High,Moderate,Yes,Good,Placed
+Low,Average,Low,Weak,No,Poor,Not Placed
+High,Good,High,Strong,Yes,Average,Placed
+Medium,Average,Medium,Moderate,Yes,Average,Placed
+Low,Poor,Medium,Weak,No,Poor,Not Placed
+High,Average,High,Strong,No,Good,Placed
+Medium,Good,Medium,Moderate,No,Average,Placed
+Low,Poor,Low,Weak,No,Average,Not Placed
+High,Good,High,Strong,Yes,Good,Placed
+Medium,Average,High,Moderate,Yes,Good,Placed
+Low,Average,Medium,Weak,No,Poor,Not Placed
+High,Good,High,Strong,Yes,Good,Placed
+Medium,Poor,Medium,Weak,No,Average,Not Placed
+Low,Poor,Low,Weak,No,Poor,Not Placed
+High,Average,Medium,Strong,Yes,Good,Placed
+Medium,Good,High,Moderate,No,Good,Placed
+Low,Average,Low,Weak,No,Poor,Not Placed
+High,Good,High,Strong,Yes,Good,Placed
+Medium,Average,Medium,Moderate,Yes,Average,Placed
+Low,Poor,Low,Weak,No,Poor,Not Placed
+High,Good,Medium,Strong,No,Good,Placed
+Medium,Good,High,Moderate,Yes,Good,Placed

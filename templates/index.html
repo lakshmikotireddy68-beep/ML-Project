@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Placement Eligibility Prediction</h1>
+
+    <form action="/predict" method="post">
+
+        <label>CGPA:</label>
+        <select name="CGPA">
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+        </select>
+
+        <label>Communication Skills:</label>
+        <select name="Communication_Skills">
+            <option>Good</option>
+            <option>Average</option>
+            <option>Poor</option>
+        </select>
+
+        <label>Aptitude Score:</label>
+        <select name="Aptitude_Score">
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+        </select>
+
+        <label>Technical Skills:</label>
+        <select name="Technical_Skills">
+            <option>Strong</option>
+            <option>Moderate</option>
+            <option>Weak</option>
+        </select>
+
+        <label>Internship Experience:</label>
+        <select name="Internship_Experience">
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label>Projects Completed:</label>
+        <select name="Projects_Completed">
+            <option>Good</option>
+            <option>Average</option>
+            <option>Poor</option>
+        </select>
+
+        <button type="submit">Predict Placement</button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+</div>
+
+</body>
+</html>
